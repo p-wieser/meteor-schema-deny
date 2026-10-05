@@ -1,5 +1,11 @@
 # Change Log
 
+## 5.0.1-rc.0
+
+Updated dependencies for `aldeed:collection2@5.0.0`
+
+Updated dependencies for `aldeed:simple-schema@3.0.0`
+
 ## 4.0.2
 
 Updated dependencies for `aldeed:collection2@4.0.4`
